@@ -1,11 +1,11 @@
 {
-    "name": "sᴏɴᴀʟɪ ᴍᴜsɪᴄ",
+    "name": "sᴏɴᴀ ᴍᴜsɪᴄ",
     "description": "A Telegram Music Player Bot, written in Python with Pyrogram and Py-Tgcalls.",
-    "logo": "https://files.catbox.moe/fdkxi4.jpg",
+    "logo": "https://telegra.ph/file/c53d9a7df9dbaa5f4db05.jpg",
     "keywords": [
     "python3",
     "telegram",
-    "PurviBots",
+    "bot",
     "MusicBot",
     "telegram-bot",
     "pyrogram"
@@ -13,12 +13,12 @@
     "env": {
       "API_ID": {
         "description": "Get this value from https://my.telegram.org",
-        "value": "24168862",
+        "value": "",
         "required": true
       },
       "API_HASH": {
         "description": "Get this value from https://my.telegram.org",
-        "value": "916a9424dd1e58ab7955001ccc0172b3",
+        "value": "",
         "required": true
       },
       "BOT_TOKEN": {
@@ -32,12 +32,22 @@
         "required": true
       },
       "OWNER_ID": {
-        "description": "Go @MissRose_Bot And type /id and get The user id of user whom you would like to add as OWNER.",
-        "value": "7473021518",
+        "description": "The user id of user whom you would like to add as OWNER.",
+        "value": "",
         "required": true
       },
       "STRING_SESSION": {
-        "description": "A Pyrogram v2 String Session from @StringFatherRobot  on Telegram.",
+        "description": "A Pyrogram v2 String Session from KING_STRING_SESSION_BOT on Telegram.",
+        "value": "",
+        "required": true
+      },
+      "SHRUTI_API_URL": {
+        "description": "Download API url. Leave it as it is.",
+        "value": "https://api.shrutibots.in",
+        "required": true
+      },
+      "SHRUTI_API_KEY": {
+        "description": "Get your API key from https://dash.shrutibots.in",
         "value": "",
         "required": true
       },
@@ -53,7 +63,7 @@
       },
       "LOGGER_ID": {
         "description": "Your Log Group ID, add your bot and promote as an admin with full rights!. Channel ki id mat daal dena bsdk.",
-        "value": "-1002141133985",
+        "value": "",
         "required": true
       }
     },
